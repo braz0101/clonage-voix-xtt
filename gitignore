@@ -1,0 +1,25 @@
+# Fichiers audio générés
+*.wav
+*.mp3
+*.ogg
+
+# Modèles téléchargés localement
+*.pt
+*.pth
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
